@@ -1,0 +1,1 @@
+Az új resource mappát a korábbi helyett telepítsd. A régi streamből csak a legutolsó 5 YCD fájlt másold át. A resource neve blacksector_rescue_cushion marad. Az items.lua változatlan. A natív streamelést a manifest YTYP bejegyzése végzi. F8: modellbetöltési hiba részletei.
